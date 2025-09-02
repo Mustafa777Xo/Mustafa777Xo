@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a Frontend Engineer, UI/UX Designer, and Data Analyst based in Riyadh, Saudi Arabia. With a Bachelor's degree in Information Technology and multiple certifications in advanced data analytics and machine learning, I specialize in creating responsive web and mobile applications using modern technologies like Vue.js and Flutter.<br><br>I’m passionate about leveraging my skills to build impactful solutions that enhance user experiences and drive business growth.
+I design and ship software end-to-end. TypeScript/JavaScript for web & mobile; Python/SQL for applied ML. I focus on clear UX, reliable APIs, and measurable outcomes.
 
 
 ## 🌐 Socials:
